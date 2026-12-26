@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T09:54:39.046668+00:00",
+  "generated": "2026-12-26T09:52:10.831064+00:00",
   "events": [
     {
       "event_id": "flood-2023-07",
@@ -118,8 +118,8 @@
       }
     },
     {
-      "event_id": "pass-20261222-12",
-      "label": "Latest pass 2026-12-22T12:54Z \u2014 auto-refresh",
+      "event_id": "pass-20261225-00",
+      "label": "Latest pass 2026-12-25T00:43Z \u2014 auto-refresh",
       "baseline_items_by_orbit": {
         "ascending": [
           "S1A_IW_GRDH_1SDV_20260125T125503_20260125T125532_062924_07E4C2_rtc",
@@ -135,10 +135,10 @@
         ]
       },
       "event_items_by_orbit": {
-        "ascending": [
+        "descending": [
           {
-            "id": "S1D_IW_GRDH_1SDV_20261222T125437_20261222T125506_006018_00BA3C_rtc",
-            "datetime": "2026-12-22T12:54:52.172817Z"
+            "id": "S1D_IW_GRDH_1SDV_20261225T004327_20261225T004352_006054_00BB83_rtc",
+            "datetime": "2026-12-25T00:43:40.087248Z"
           }
         ]
       },
@@ -147,30 +147,30 @@
         "area_km2": 33.986
       },
       "flood_new_inundation": {
-        "pixels": 23101,
-        "area_km2": 15.678
+        "pixels": 9326,
+        "area_km2": 6.329
       },
-      "flood_polygon_count": 383,
+      "flood_polygon_count": 148,
       "largest_flood_polys_km2": [
-        0.8283,
-        0.81,
-        0.6235,
-        0.4818,
-        0.4496,
-        0.4425,
-        0.3043,
-        0.2876,
-        0.2596,
-        0.2437
+        0.4783,
+        0.4782,
+        0.3582,
+        0.3355,
+        0.3194,
+        0.2143,
+        0.1892,
+        0.1857,
+        0.1817,
+        0.1546
       ],
       "classification": {
         "diagnostics": [
           {
-            "orbit": "ascending",
+            "orbit": "descending",
             "z_threshold": 1.5,
-            "usable_frac": 0.982,
-            "item": "S1D_IW_GRDH_1SDV_20261222T125437_20261222T125506_006018_00BA3C_rtc",
-            "datetime": "2026-12-22T12:54:52.172817Z"
+            "usable_frac": 0.335,
+            "item": "S1D_IW_GRDH_1SDV_20261225T004327_20261225T004352_006054_00BB83_rtc",
+            "datetime": "2026-12-25T00:43:40.087248Z"
           }
         ],
         "vh_abs_cap_db": -17.0,
@@ -185,15 +185,15 @@
         "read_level": "COG overview 1 (~20 m)",
         "min_poly_ha": 0.5
       },
-      "runtime_s": 22.4,
+      "runtime_s": 19.7,
       "population_exposure": {
-        "exposed_people": 54830,
+        "exposed_people": 16046,
         "aoi_population": 41619244,
-        "exposed_pct": 0.132,
+        "exposed_pct": 0.039,
         "source": "Meta Data for Good HRSL population v1.5 (~30 m), CC-BY 4.0"
       },
       "artifacts": {
-        "flood_geojson_kb": 164.3,
+        "flood_geojson_kb": 66.3,
         "perm_geojson_kb": 345.2,
         "qa_png": "qa_triptych.png"
       }
